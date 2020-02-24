@@ -2,10 +2,10 @@
 ## Top/start page for documentation of:
 
 1. Data files naming rules (draft)
-    * [file & sample naming](/doc/naming_rules) 
+    * [file & sample naming](/darked89/utils_2019/master/wiki/doc/naming_rules) 
 
 1.  hardware
-    *  [servers, workstations, etc.](/hard/hardware)
+    *  [servers, workstations, etc.](/darked89/utils_2019/master/wiki//hard/hardware)
 1.  software
 
     * bioinformatics software
